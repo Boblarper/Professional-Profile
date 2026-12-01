@@ -23,9 +23,9 @@
     },
     'Special themes': {
       Cyberpunk: 'f7ed38 241331 49344c 71145f 746934 fff892',
-      Crimson: '241519 f8eae0 cfb5b6 efa29c 56343c 301c22',
-      Bubblegum: 'ffdeef 50213d 783b61 932979 d89bbd ffeef7',
-      Terminal: '0c130f c7f7c9 9ecda5 86ff91 38573e 142119'
+      Crimson: '230909 fde9e5 ddbcb6 ff9388 653033 371315',
+      Bubblegum: 'ffedf6 4a1934 884666 952a61 e5bbce fff8fb',
+      Terminal: '060a07 79ff83 8bcb91 55ff66 355c3b 101e12'
     }
   };
   const palettes = Object.assign({}, ...Object.values(groups));

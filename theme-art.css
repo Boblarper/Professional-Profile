@@ -1,0 +1,27 @@
+@font-face {font-family:Chakra Petch;src:url(assets/fonts/cyber.woff) format("woff");font-display:swap}
+@font-face {font-family:Quicksand;src:url(assets/fonts/bubble.woff) format("woff");font-weight:300 700;font-display:swap}
+@font-face {font-family:Crimson Pro;src:url(assets/fonts/crimson.woff) format("woff");font-weight:200 900;font-display:swap}
+@font-face {font-family:Space Mono;src:url(assets/fonts/terminal.woff) format("woff");font-display:swap}
+html[data-theme="Cyberpunk"] {--reading-font:'Chakra Petch',sans-serif}
+html[data-theme="Crimson"] {--reading-font:'Crimson Pro',serif}
+html[data-theme="Bubblegum"] {--reading-font:'Quicksand',sans-serif}
+html[data-theme="Terminal"] {--reading-font:'Space Mono',monospace;--mono:var(--reading-font)}
+html[data-theme] :is(.brand b,.index span,.console strong) {font-family:var(--reading-font)}
+html[data-theme] :is(h1,h2,h3,.console strong) {text-transform:none}
+html[data-theme="Bubblegum"] :is(h1,h2,h3,.console strong) {font-weight:600}
+html[data-theme="Cyberpunk"] :is(h1,h2,h3,.console strong) {font-weight:700;letter-spacing:-.035em}
+html[data-theme] h1 em {font-style:normal}
+.art {
+  --crt-case:color-mix(in srgb,var(--accent) 48%,var(--bg));
+  --crt-side:color-mix(in srgb,var(--accent) 25%,var(--bg));
+  --crt-top:color-mix(in srgb,var(--accent) 68%,var(--bg));
+  --crt-edge:var(--text);
+  --crt-vents:var(--accent);
+  --crt-rim:color-mix(in srgb,var(--text) 35%,var(--crt-top));
+  --crt-bezel:var(--line);
+  --crt-screen:color-mix(in srgb,var(--bg) 80%,var(--line));
+  --crt-scan:color-mix(in srgb,var(--accent) 20%,var(--crt-screen));
+  --crt-phosphor:var(--accent);
+  background-color:color-mix(in srgb,var(--accent) 15%,var(--bg));
+}
+.workstation {position:absolute;right:0;width:59%;height:100%;pointer-events:none}
