@@ -40,6 +40,7 @@
     const name = selected === 'System' ? (scheme.matches ? 'Dark' : 'Light') : selected;
     const colors = palettes[name].split(' ');
     const root = document.documentElement;
+    root.setAttribute('data-theme', name);
     ['bg','text','muted','accent','line','card'].forEach((key, i) => root.style.setProperty('--'+key,'#'+colors[i]));
     root.style.colorScheme = (name in groups['Light themes'] || ['Cyberpunk','Bubblegum'].includes(name)) ? 'light' : 'dark';
     document.querySelector('meta[name="theme-color"]').content = '#'+colors[0];
